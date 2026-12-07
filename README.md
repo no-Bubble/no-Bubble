@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/no-Bubble/no-Bubble/main/avatar.gif" width="169" alt="nobubble">
+  <img src="https://raw.githubusercontent.com/no-Bubble/no-Bubble/main/avatar-winged.gif" width="169" alt="nobubble">
 </p>
 
 <h1 align="center">nobubble</h1>
